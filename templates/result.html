@@ -1,0 +1,13 @@
+<!doctype html>
+<html>
+  <body>
+    <h3>Result</h3>
+    {% if meta %}
+      <pre>{{ meta | tojson(indent=2) }}</pre>
+    {% endif %}
+    {% if zip_file %}
+      <a href="{{ url_for('download_zip', filename=zip_file) }}">Download ZIP of results</a>
+    {% endif %}
+    <p><a href="{{ url_for('index') }}">Back</a></p>
+  </body>
+</html>
